@@ -80,3 +80,10 @@
 /* Approved five-point comparison: white/red versus navy/green. */
 .benefit-v4{background:#F6F7F9}.benefit-v4 h2{text-align:center;margin-bottom:24px}.compare-v4{align-items:stretch;gap:12px}.compare-v4 .manual-v4{background:#fff;border:1px solid #E3E7EC}.compare-v4 .manual-v4 h3{color:#991b1b}.compare-v4 h3{text-align:center}.compare-v4>div{display:grid;grid-template-rows:auto repeat(5,minmax(56px,1fr));padding:20px;gap:10px}.compare-v4 p{align-items:center;border:0;padding:4px 0;line-height:1.55;gap:10px}.compare-v4 svg{flex:0 0 22px;color:#DC2626}.compare-v4 .codmar-v4 svg{color:#7FD1A8}.compare-v4 .comparison-text{color:#0F1B2A;font-weight:500}.compare-v4 .codmar-v4 .comparison-text{color:#fff}.compare-v4 .codmar-v4 h3{color:#FFB800}
 @media(max-width:700px){.compare-v4{gap:8px}.compare-v4>div{padding:12px 10px;gap:7px;grid-template-rows:auto repeat(5,minmax(58px,1fr))}.compare-v4 h3{font-size:16px;line-height:1.4;margin-bottom:4px}.compare-v4 p{font-size:13px;gap:6px}.compare-v4 svg{width:18px;height:18px;flex-basis:18px}.benefit-v4 h2{margin-bottom:20px}}
+
+/* Comparison: allow long localized labels to wrap inside both cards. */
+.compare-v4>div{min-width:0;grid-template-columns:minmax(0,1fr);grid-template-rows:auto repeat(5,minmax(0,auto));align-content:start}
+.compare-v4 p{display:grid;grid-template-columns:22px minmax(0,1fr);min-width:0;align-items:center;white-space:normal;min-height:44px}
+.compare-v4 p .comparison-text{display:block;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;word-break:normal;flex:1 1 0}
+.compare-v4 h3{overflow-wrap:anywhere}
+@media(max-width:700px){.compare-v4>div{grid-template-rows:auto repeat(5,minmax(0,auto));gap:5px}.compare-v4 p{grid-template-columns:18px minmax(0,1fr);min-height:48px;padding:4px 0;line-height:1.4}.compare-v4 p .comparison-text{font-size:13px}}
