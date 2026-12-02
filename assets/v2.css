@@ -57,3 +57,4 @@
  .foot2 .wrap{grid-template-columns:minmax(0,1fr)}.foot2 .links{text-align:start}
  .phone{width:160px}
 }
+@media (max-width:600px){.top{flex-wrap:wrap;row-gap:12px}.top-r{width:100%;justify-content:space-between;flex-wrap:wrap;gap:8px}}
